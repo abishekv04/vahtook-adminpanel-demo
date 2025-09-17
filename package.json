@@ -1,0 +1,31 @@
+{
+  "name": "vahtook-admin-panel",
+  "version": "1.0.0",
+  "description": "Vahtook logistics platform admin panel with Next.js frontend and Node.js backend",
+  "scripts": {
+    "setup": "setup.bat",
+    "start": "start-both-servers.bat",
+    "dev": "start-both-servers.bat",
+    "backend": "cd backend && npm start",
+    "frontend": "cd admin-panel && npm run dev"
+  },
+  "workspaces": [
+    "backend",
+    "admin-panel"
+  ],
+  "keywords": [
+    "admin-panel",
+    "logistics",
+    "nextjs",
+    "nodejs",
+    "express",
+    "mysql",
+    "typescript"
+  ],
+  "author": "Vahtook Team",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vahtook/vahtook-project.git"
+  }
+}
